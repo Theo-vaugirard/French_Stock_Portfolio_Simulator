@@ -1,0 +1,21 @@
+{
+    "portfolio": [
+        {
+            "nom": "Apple",
+            "symbole": "AAPL",
+            "quantite": 100.0,
+            "prix_achat": 100.0,
+            "date_achat": "2026-04-21 22:43:00"
+        }
+    ],
+    "transactions": [
+        {
+            "type": "ACHAT",
+            "symbole": "AAPL",
+            "nom": "Apple",
+            "quantite": 100.0,
+            "prix": 100.0,
+            "date": "2026-04-21 22:43:00"
+        }
+    ]
+}
